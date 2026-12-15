@@ -124,6 +124,10 @@ P: (949) 702-0139
 E: scott@checkpointplanning.com
 www.checkpointplanning.com
 
-*This material is for educational purposes only and is not tax, legal, or investment advice. Please consult your attorney or tax advisor regarding your specific situation. Scott Marcoe offers products and services using the following business names: Checkpoint Planning – Capstone Financial Group – insurance and financial services | Ameritas Investment Company, LLC (AIC), Member FINRA/SIPC – securities and investments | Ameritas Advisory Services, LLC (AAS) – investment advisory services. AIC and AAS are not affiliated with Capstone Financial Group.*
+*This material is for educational purposes only and is not tax, legal, or investment advice. Please consult your attorney or tax advisor regarding your specific situation.*
+
+*Scott Marcoe offers financial planning and advisory services using the following business name: Checkpoint Planning.*
+
+*Scott Marcoe is an Investment Advisor Representative of Castle Capital Management LLC. Castle Capital Management is a state-registered investment adviser located in Irvine, CA. Castle Capital Management may only transact business in those states in which it is registered or qualifies for an exemption or exclusion from registration requirements.*
 
 *© 2026 Checkpoint Planning. All rights reserved.*
